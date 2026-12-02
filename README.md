@@ -103,6 +103,7 @@ Beyond coding, I contribute to technology initiatives, student leadership, entre
 
 ### Kotlin Development
 
+
 <sub>Building Android application logic and maintainable software.</sub>
 
 </td>

@@ -5,7 +5,6 @@
 
 <div align="center">
 
-
 <p align="center">
   <img src="./assets/hero.svg" width="100%" alt="Zafar Ali - Android Developer"/>
 </p>

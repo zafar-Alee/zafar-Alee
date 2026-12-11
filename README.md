@@ -456,7 +456,6 @@ I enjoy documenting technical learning, sharing development experiences, and exp
 </div>
 
 ---
-
 <!-- ========================================================= -->
 <!-- ANIMATED FOOTER                                           -->
 <!-- ========================================================= -->
